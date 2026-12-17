@@ -4,17 +4,17 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/momaid"><img alt="LinkedIn: in/momaid" src="https://img.shields.io/badge/LinkedIn-in%2Fmomaid-6D7CFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0D12"></a>
-  <a href="mailto:umaidfaisal@outlook.com"><img alt="Email umaidfaisal@outlook.com" src="https://img.shields.io/badge/Email-umaidfaisal%40outlook.com-3FD8E0?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0B0D12"></a>
-  <a href="https://x.com/umaidfaisal"><img alt="X: @umaidfaisal" src="https://img.shields.io/badge/X-%40umaidfaisal-A371F7?style=for-the-badge&logo=x&logoColor=white&labelColor=0B0D12"></a>
+  <a href="https://www.linkedin.com/in/momaid"><img alt="LinkedIn: in/momaid" src="https://img.shields.io/badge/LinkedIn-in%2Fmomaid-4852A8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2E2E2C"></a>
+  <a href="mailto:umaidfaisal@outlook.com"><img alt="Email umaidfaisal@outlook.com" src="https://img.shields.io/badge/Email-umaidfaisal%40outlook.com-2A8F94?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=2E2E2C"></a>
+  <a href="https://x.com/umaidfaisal"><img alt="X: @umaidfaisal" src="https://img.shields.io/badge/X-%40umaidfaisal-6C4BA3?style=for-the-badge&logo=x&logoColor=white&labelColor=2E2E2C"></a>
 </p>
 
 <p align="center">
-  <img alt="8+ years building production AI" src="https://img.shields.io/badge/8%2B%20years-production%20AI-3FB950?style=flat-square&labelColor=0B0D12">
-  <img alt="Winner, Vultr Agent Rush Hackathon" src="https://img.shields.io/badge/Vultr%20Agent%20Rush-1st%20place-E3A93C?style=flat-square&labelColor=0B0D12">
-  <img alt="Delivered across four jurisdictions" src="https://img.shields.io/badge/delivered%20in-PK%20·%20KR%20·%20SE%20·%20AE-6D7CFF?style=flat-square&labelColor=0B0D12">
-  <img alt="Runs on-premises and air-gapped" src="https://img.shields.io/badge/deploys-on--prem%20%2F%20air--gapped-3FD8E0?style=flat-square&labelColor=0B0D12">
-  <img alt="Everything here is MIT licensed" src="https://img.shields.io/badge/licence-MIT-838DA8?style=flat-square&labelColor=0B0D12">
+  <img alt="8+ years building production AI" src="https://img.shields.io/badge/8%2B%20years-production%20AI-2A7A35?style=flat-square&labelColor=2E2E2C">
+  <img alt="Winner, Vultr Agent Rush Hackathon" src="https://img.shields.io/badge/Vultr%20Agent%20Rush-1st%20place-967028?style=flat-square&labelColor=2E2E2C">
+  <img alt="Delivered across four jurisdictions" src="https://img.shields.io/badge/delivered%20in-PK%20·%20KR%20·%20SE%20·%20AE-4852A8?style=flat-square&labelColor=2E2E2C">
+  <img alt="Runs on-premises and air-gapped" src="https://img.shields.io/badge/deploys-on--prem%20%2F%20air--gapped-2A8F94?style=flat-square&labelColor=2E2E2C">
+  <img alt="Everything here is MIT licensed" src="https://img.shields.io/badge/licence-MIT-565D6F?style=flat-square&labelColor=2E2E2C">
 </p>
 
 ---
@@ -100,10 +100,10 @@ Selected systems: **Bugshot** — a self-hosted, confirmation-first vulnerabilit
 ## 📜 Certifications
 
 <p align="center">
-  <img alt="Certified through IBM" src="https://img.shields.io/badge/IBM-2%20credentials-6D7CFF?style=for-the-badge&logo=ibm&logoColor=white&labelColor=0B0D12">
-  <img alt="Certified through Coursera" src="https://img.shields.io/badge/Coursera-3%20credentials-3FD8E0?style=for-the-badge&logo=coursera&logoColor=white&labelColor=0B0D12">
-  <img alt="Certified through TryHackMe" src="https://img.shields.io/badge/TryHackMe-Jr%20Pentester-3FB950?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0B0D12">
-  <img alt="Certified through Atlassian" src="https://img.shields.io/badge/Atlassian-Agile%20PM-A371F7?style=for-the-badge&logo=atlassian&logoColor=white&labelColor=0B0D12">
+  <img alt="Certified through IBM" src="https://img.shields.io/badge/IBM-2%20credentials-4852A8?style=for-the-badge&logo=ibm&logoColor=white&labelColor=2E2E2C">
+  <img alt="Certified through Coursera" src="https://img.shields.io/badge/Coursera-3%20credentials-2A8F94?style=for-the-badge&logo=coursera&logoColor=white&labelColor=2E2E2C">
+  <img alt="Certified through TryHackMe" src="https://img.shields.io/badge/TryHackMe-Jr%20Pentester-2A7A35?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=2E2E2C">
+  <img alt="Certified through Atlassian" src="https://img.shields.io/badge/Atlassian-Agile%20PM-6C4BA3?style=for-the-badge&logo=atlassian&logoColor=white&labelColor=2E2E2C">
 </p>
 
 Every credential below links to the issuer's own verification page — none of them
