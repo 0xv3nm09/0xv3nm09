@@ -27,86 +27,6 @@ OUT = ROOT / "docs"
 
 W, H = 1280, 520
 
-BG = "#06080F"
-INK = "#F4F6FB"
-DIM = "#A7B0C6"
-FAINT = "#79839C"
-EDGE = "#1E2435"
-PURPLE = "#A371F7"
-INDIGO = "#6D7CFF"
-CYAN = "#3FD8E0"
-GREEN = "#3FB950"
-AMBER = "#E3A93C"
-PINK = "#F778BA"
-
-NAME = "MUHAMMAD OMAID"
-ROLE = "FOUNDER  &  HEAD OF AI  ·  MAGNUS MAGE"
-
-LEAD = [
-    "I build AI systems an organisation can hand real work to — agents that find",
-    "vulnerabilities, watch transactions and make calls — with deterministic code",
-    "holding the authority and a human in the loop for anything consequential.",
-]
-
-CHIPS = [
-    (GREEN, "VERIFY", "evidence"),
-    (INDIGO, "GOVERN", "authorization"),
-    (CYAN, "BREAK", "offensive security"),
-]
-
-# the loop, in the order the pulse travels it
-STAGES = [
-    (0.000, INDIGO, "PLAN",    "left"),
-    (0.125, PURPLE, "CODE",    "up"),
-    (0.375, PINK,   "BUILD",   "down"),
-    (0.500, AMBER,  "TEST",    "right"),
-    (0.625, GREEN,  "RELEASE", "up"),
-    (0.875, CYAN,   "MONITOR", "down"),
-]
-
-FOOTER = [
-    ("PYTHON · TYPESCRIPT · PYTORCH · FASTAPI", DIM, "start", 64),
-    ("ON-PREM & AIR-GAPPED  ·  NO DATA LEAVES THE BUILDING", FAINT, "middle", W / 2),
-    ("8+ YEARS  ·  15 PUBLIC REPOSITORIES", FAINT, "end", W - 64),
-]
-
-CX, CY = 985, 298      # centre of the loop, which is also the AI core
-RA, RB = 155, 172      # half-width and height of the figure-eight
-CYCLE = 13             # seconds for one trip round the loop
-
-
-def loop_point(s: float) -> tuple[float, float, float]:
-    """A point on the track, plus how near it is to the viewer.
-
-    The track is a Gerono lemniscate — the figure-eight the loop is drawn as
-    everywhere — walked from the left tip. Depth comes out of the same
-    parameter that places the point: the lower half of the eight is the near
-    half, so it is drawn bigger and brighter than the half behind it.
-    """
-    t = math.pi + 2 * math.pi * s
-    x = CX + RA * math.cos(t)
-    y = CY - RB * math.sin(t) * math.cos(t)
-    near = 0.80 + 0.34 * ((y - CY) / (RB / 2) + 1) / 2
-    return x, y, near
-
-
-ALT = (
-    "Muhammad Omaid — Founder and Head of AI at Magnus Mage. A dark banner with "
-    "a slowly drifting colour wash behind it. The lead text: I build AI systems an "
-    "organisation can hand real work to — agents that find vulnerabilities, watch "
-    "transactions and make calls — with deterministic code holding the authority "
-    "and a human in the loop for anything consequential. Three tags follow: "
-    "VERIFY, evidence; GOVERN, authorization; BREAK, offensive security. On the "
-    "right, an animated figure-eight delivery loop drawn as a solid raised track. "
-    "Six coloured blocks stand on it in order — PLAN, CODE, BUILD, TEST, RELEASE "
-    "and MONITOR — each casting a shadow, and at the crossing where both halves "
-    "of the loop meet sits a cut gem labelled AI CORE. A pulse of light runs the "
-    "whole circuit without stopping, passing through the core twice a lap, and "
-    "each block lifts and lights up as the pulse reaches it. Along the bottom: "
-    "Python, TypeScript, PyTorch, FastAPI; on-premises and air-gapped, no data "
-    "leaves the building; 8+ years, 15 public repositories."
-)
-
 
 def rgb(c: str) -> tuple[int, int, int]:
     return tuple(int(c[i:i + 2], 16) for i in (1, 3, 5))
@@ -130,6 +50,117 @@ def esc(s: str) -> str:
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
+# The banner sits on a GitHub profile, and GitHub has two themes. A dark slab
+# reads as a hole punched in a light page, so the ground is a warm light
+# neutral — cement — which holds its own against white and against #0D1117.
+# Every other colour is derived from it, so the two can never drift apart.
+
+BG = "#E7E4DD"          # the ground: cement
+INK = "#161A23"
+DIM = "#474E60"
+FAINT = "#6B7384"
+EDGE = "#C8C4BA"
+
+# Scene tokens, all pitched against that ground.
+TRACK = "#B4AEA2"       # the loop's body
+TRACK_NEAR = "#9B9486"  # its near half, lit harder
+DROP = "#C2BDB2"        # the track's offset shadow
+SHADOW = "#C6C1B6"      # what each block casts
+BORDER = "#D0CCC3"      # a hairline, so the slab has an edge on a white page
+RX = 16                 # and a corner, for the same reason
+AURORA_OP = "0.22"      # the washes stay a hint on a pale ground, not a haze
+
+# The accents are one family of hues, darkened to carry on cement. On a dark
+# ground they would be used neat; here they would glare, so each is mixed
+# toward black by the same amount and stays in step with the rest.
+ACCENT_SHIFT = 0.34
+
+
+def accent(c: str) -> str:
+    return dark(c, ACCENT_SHIFT)
+
+
+def label_ink(c: str) -> str:
+    """Stage names sit on the ground, not on their block: darker still."""
+    return dark(c, 0.50)
+
+
+PURPLE = accent("#A371F7")
+INDIGO = accent("#6D7CFF")
+CYAN = accent("#3FD8E0")
+GREEN = accent("#3FB950")
+AMBER = accent("#E3A93C")
+PINK = accent("#F778BA")
+MINT = accent("#49D6A8")
+TEAL = accent("#2DD4BF")
+
+NAME = "MUHAMMAD OMAID"
+ROLE = "FOUNDER  &  HEAD OF AI  ·  MAGNUS MAGE"
+
+LEAD = [
+    "I build AI and Web3 systems an organisation can hand real work to — where",
+    "the model proposes, deterministic code holds the authority, every decision",
+    "leaves a receipt anyone can re-run, and a human stays in the loop.",
+]
+
+
+# the loop, in the order the pulse travels it
+STAGES = [
+    (0.000, INDIGO, "PLAN",    "left"),
+    (0.125, PURPLE, "CODE",    "up"),
+    (0.375, PINK,   "BUILD",   "down"),
+    (0.500, AMBER,  "TEST",    "right"),
+    (0.625, GREEN,  "RELEASE", "up"),
+    (0.875, CYAN,   "MONITOR", "down"),
+]
+
+HACK = (AMBER, "HACKATHONS", "1× winner · more to come")
+
+FOOTER = [
+    ("PYTHON · TYPESCRIPT · SOLIDITY · PYTORCH", DIM, "start", 64),
+    ("ON-PREM & AIR-GAPPED  ·  NO DATA LEAVES THE BUILDING", FAINT, "middle", W / 2),
+    ("8+ YEARS  ·  PK · KR · SE · AE", FAINT, "end", W - 64),
+]
+
+CX, CY = 985, 298      # centre of the loop, which is also the AI core
+RA, RB = 155, 172      # half-width and height of the figure-eight
+CYCLE = 13             # seconds for one trip round the loop
+
+
+def loop_point(s: float) -> tuple[float, float, float]:
+    """A point on the track, plus how near it is to the viewer.
+
+    The track is a Gerono lemniscate — the figure-eight the loop is drawn as
+    everywhere — walked from the left tip. Depth comes out of the same
+    parameter that places the point: the lower half of the eight is the near
+    half, so it is drawn bigger and brighter than the half behind it.
+    """
+    t = math.pi + 2 * math.pi * s
+    x = CX + RA * math.cos(t)
+    y = CY - RB * math.sin(t) * math.cos(t)
+    near = 0.80 + 0.34 * ((y - CY) / (RB / 2) + 1) / 2
+    return x, y, near
+
+
+ALT = (
+    "Muhammad Omaid — Founder and Head of AI at Magnus Mage. A pale cement-grey "
+    "banner with a slowly drifting colour wash behind it. The lead text: I build "
+    "AI and Web3 "
+    "systems an organisation can hand real work to — where the model proposes, "
+    "deterministic code holds the authority, every decision leaves a receipt "
+    "anyone can re-run, and a human stays in the loop. Below it a tag reads "
+    "HACKATHONS — one win so far, more to come. On the "
+    "right, an animated figure-eight delivery loop drawn as a solid raised track. "
+    "Six coloured blocks stand on it in order — PLAN, CODE, BUILD, TEST, RELEASE "
+    "and MONITOR — each casting a shadow, and at the crossing where both halves "
+    "of the loop meet sits a cut gem labelled AI CORE. A pulse of light runs the "
+    "whole circuit without stopping, passing through the core twice a lap, and "
+    "each block lifts and lights up as the pulse reaches it. Along the bottom: "
+    "Python, TypeScript, Solidity, PyTorch; on-premises and air-gapped, no data "
+    "leaves the building; 8+ years; delivered in Pakistan, South Korea, Sweden and the UAE."
+)
+
+
 STYLE = """
 .aurora  { animation: drift 26s ease-in-out infinite alternate; }
 .aurora2 { animation: drift2 31s ease-in-out infinite alternate; }
@@ -150,7 +181,7 @@ STYLE = """
 @keyframes drift3 { from { transform: translate(0,0) } to { transform: translate(40px,-44px) } }
 @keyframes mote   { 0%,100% { transform: translateY(0); opacity:.28 }
                     50%     { transform: translateY(-16px); opacity:.58 } }
-@keyframes breathe{ 0%,100% { opacity: .22 } 50% { opacity: .55 } }
+@keyframes breathe{ 0%,100% { opacity: .05 } 50% { opacity: .15 } }
 @keyframes flow   { to { stroke-dashoffset: -44 } }
 @keyframes flash  { 0% { opacity: 0 } 6% { opacity: .85 } 34%,100% { opacity: 0 } }
 @keyframes lift   { 0% { transform: translateY(0) } 6% { transform: translateY(-5px) }
@@ -225,24 +256,23 @@ def render() -> str:
     add(f'<style>/*<![CDATA[*/{STYLE}{travel_css()}/*]]>*/</style>')
 
     add("<defs>")
-    for n, c in (("au1", PURPLE), ("au2", CYAN), ("au3", INDIGO), ("au4", PINK)):
+    for n, c in (("au1", CYAN), ("au2", GREEN), ("au3", INDIGO), ("au4", TEAL)):
         add(f'<radialGradient id="{n}"><stop offset="0%" stop-color="{c}" '
             f'stop-opacity="0.55"/><stop offset="100%" stop-color="{c}" '
             f'stop-opacity="0"/></radialGradient>')
     add(f'<linearGradient id="nameg" x1="0" y1="0" x2="1" y2="0">'
-        f'<stop offset="0%" stop-color="{PURPLE}"/>'
-        f'<stop offset="42%" stop-color="{INDIGO}"/>'
-        f'<stop offset="74%" stop-color="{CYAN}"/>'
-        f'<stop offset="100%" stop-color="{GREEN}"/></linearGradient>')
+        f'<stop offset="0%" stop-color="{CYAN}"/>'
+        f'<stop offset="52%" stop-color="{MINT}"/>'
+        f'<stop offset="100%" stop-color="{INDIGO}"/></linearGradient>')
     add('<filter id="soft" x="-60%" y="-60%" width="220%" height="220%">'
         '<feGaussianBlur stdDeviation="26"/></filter>')
     add('<filter id="glow" x="-80%" y="-80%" width="260%" height="260%">'
         '<feGaussianBlur stdDeviation="7"/></filter>')
     add("</defs>")
 
-    add(f'<rect width="{W}" height="{H}" fill="{BG}"/>')
+    add(f'<rect width="{W}" height="{H}" rx="{RX}" fill="{BG}"/>')
 
-    add('<g filter="url(#soft)" opacity="0.85">')
+    add(f'<g filter="url(#soft)" opacity="{AURORA_OP}">')
     add('<ellipse class="aurora"  cx="250" cy="140" rx="300" ry="190" fill="url(#au1)"/>')
     add('<ellipse class="aurora2" cx="990" cy="400" rx="340" ry="210" fill="url(#au2)"/>')
     add('<ellipse class="aurora3" cx="760" cy="60"  rx="280" ry="160" fill="url(#au3)"/>')
@@ -257,34 +287,36 @@ def render() -> str:
         add("</g>")
 
     # ---- masthead
-    txt(64, 104, NAME, size=46, fill="url(#nameg)", weight=800, spacing="0.015em")
-    txt(64, 136, ROLE, size=14, fill=DIM, weight=600, spacing="0.16em", mono=True)
-    add(f'<rect x="64" y="164" width="430" height="1" fill="{EDGE}"/>')
+    txt(64, 140, NAME, size=46, fill="url(#nameg)", weight=800, spacing="0.015em")
+    txt(64, 172, ROLE, size=14, fill=DIM, weight=600, spacing="0.16em", mono=True)
+    add(f'<rect x="64" y="200" width="430" height="1" fill="{EDGE}"/>')
 
     for i, line in enumerate(LEAD):
-        txt(64, 200 + i * 29, line, size=16.5,
+        txt(64, 242 + i * 30, line, size=17,
             fill=INK if i == 0 else DIM, weight=450)
 
-    x = 64
-    for tone, head, sub in CHIPS:
-        label = f"{head}  {sub}"
-        cwid = 7.6 * len(label) + 40
-        add(f'<rect x="{x}" y="312" width="{cwid}" height="36" rx="18" '
-            f'fill="{mix(tone,.86,BG)}" stroke="{tone}" stroke-width="1.2" '
-            f'stroke-opacity="0.55"/>')
-        add(f'<circle cx="{x+19}" cy="330" r="4.5" fill="{tone}"/>')
-        txt(x + 32, 335, head, size=12.5, fill=tone, weight=800,
-            spacing="0.1em", mono=True)
-        txt(x + 32 + 8.6 * len(head) + 12, 335, sub, size=12.5, fill=DIM, weight=500)
-        x += cwid + 12
+
+    # ---- hackathons
+    tone, head, sub = HACK
+    label = f"{head}  {sub}"
+    tw = 7.6 * len(label) + 48
+    add(f'<rect x="64" y="332" width="{tw}" height="38" rx="19" '
+        f'fill="{mix(tone,.88,BG)}" stroke="{tone}" stroke-width="1.2" '
+        f'stroke-opacity="0.6"/>')
+    add(f'<circle cx="{64+22}" cy="351" r="5" fill="{tone}"/>')
+    add(f'<circle cx="{64+22}" cy="351" r="11" fill="{tone}" filter="url(#glow)" '
+        f'opacity="0.45" class="halo"/>')
+    txt(64 + 38, 356, head, size=12.5, fill=tone, weight=800,
+        spacing="0.1em", mono=True)
+    txt(64 + 38 + 8.6 * len(head) + 14, 356, sub, size=12.5, fill=DIM, weight=500)
 
     # ---- the loop: an extruded track, carrying the stages
-    add(f'<path d="{track(0,1)}" fill="none" stroke="#05070C" stroke-width="22" '
+    add(f'<path d="{track(0,1)}" fill="none" stroke="{DROP}" stroke-width="22" '
         f'stroke-linecap="round" transform="translate(0,9)" opacity="0.75"/>')
-    add(f'<path d="{track(0,1)}" fill="none" stroke="#161C2C" stroke-width="20" '
+    add(f'<path d="{track(0,1)}" fill="none" stroke="{TRACK}" stroke-width="20" '
         f'stroke-linecap="round"/>')
     for lo, hi in ((0.25, 0.5), (0.75, 1.0)):     # the near half, lit harder
-        add(f'<path d="{track(lo,hi)}" fill="none" stroke="#222A40" '
+        add(f'<path d="{track(lo,hi)}" fill="none" stroke="{TRACK_NEAR}" '
             f'stroke-width="20" stroke-linecap="round"/>')
     add(f'<path class="flow" d="{track(0,1)}" fill="none" stroke="{INDIGO}" '
         f'stroke-width="2.2" stroke-opacity="0.5" stroke-dasharray="6 16"/>')
@@ -294,7 +326,7 @@ def render() -> str:
         px, py, near = loop_point(frac)
         a, h = 19 * near, 26 * near
         add(f'<ellipse cx="{px:.1f}" cy="{py+4:.1f}" rx="{a*1.5:.1f}" '
-            f'ry="{a*0.62:.1f}" fill="#04060B" opacity="0.6"/>')
+            f'ry="{a*0.62:.1f}" fill="{SHADOW}" opacity="0.6"/>')
         add(f'<ellipse class="halo" cx="{px:.1f}" cy="{py-h/2:.1f}" rx="{a*1.9:.1f}" '
             f'ry="{a*1.5:.1f}" fill="{tone}" filter="url(#glow)"/>')
         add(f'<g class="lift s_{name}">')
@@ -305,16 +337,16 @@ def render() -> str:
             f'fill="{light(tone,.7)}" opacity="0"/>')
         add("</g>")
         if side == "left":
-            txt(px - a - 16, py + 5, name, size=12.5, fill=light(tone, .3),
+            txt(px - a - 16, py + 5, name, size=12.5, fill=label_ink(tone),
                 weight=800, spacing="0.12em", mono=True, anchor="end")
         elif side == "right":
-            txt(px + a + 16, py + 5, name, size=12.5, fill=light(tone, .3),
+            txt(px + a + 16, py + 5, name, size=12.5, fill=label_ink(tone),
                 weight=800, spacing="0.12em", mono=True)
         elif side == "up":
-            txt(px, top - a / 2 - 13, name, size=12.5, fill=light(tone, .3),
+            txt(px, top - a / 2 - 13, name, size=12.5, fill=label_ink(tone),
                 weight=800, spacing="0.12em", mono=True, anchor="middle")
         else:
-            txt(px, py + 27, name, size=12.5, fill=light(tone, .3),
+            txt(px, py + 27, name, size=12.5, fill=label_ink(tone),
                 weight=800, spacing="0.12em", mono=True, anchor="middle")
 
     # ---- the AI core, sitting on the crossing every lap passes through
@@ -335,7 +367,7 @@ def render() -> str:
     add(f'<polygon points="{CX},{CY-gh} {CX+gw},{CY} {CX},{CY+gh} {CX-gw},{CY}" '
         f'fill="none" stroke="{light(CYAN,.5)}" stroke-width="1.4"/>')
     add("</g>")
-    txt(CX, CY + gh + 22, "AI CORE", size=12, fill=light(CYAN, .3), weight=800,
+    txt(CX, CY + gh + 22, "AI CORE", size=12, fill=label_ink(CYAN), weight=800,
         spacing="0.14em", mono=True, anchor="middle")
 
     # ---- what travels the loop
@@ -354,6 +386,8 @@ def render() -> str:
         txt(x, 496, label, size=12.5, fill=fill, weight=600,
             spacing="0.08em", mono=True, anchor=anchor)
 
+    add(f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="{RX}" '
+        f'fill="none" stroke="{BORDER}" stroke-width="1"/>')
     add("</svg>")
     return "\n".join(parts)
 

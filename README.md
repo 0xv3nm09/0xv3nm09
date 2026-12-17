@@ -1,6 +1,6 @@
 <p align="center">
   <img src="docs/banner.svg" width="100%"
-       alt="Muhammad Omaid — Founder and Head of AI at Magnus Mage. A badge reads 1st place, Vultr Agent Rush. I build AI systems an organisation can hand real work to — agents that find vulnerabilities, watch transactions and make calls — with deterministic code holding the authority and a human in the loop for anything consequential. Three tags: VERIFY, evidence; GOVERN, authorization; BREAK, offensive security. An animated isometric scene shows three towers — PROPOSE, EXECUTE, DECIDE — with pulses of light travelling between them and leaving as a receipt. Python, TypeScript, PyTorch, FastAPI; on-premises and air-gapped, no data leaves the building; 8+ years, 15 public repositories." />
+       alt="Muhammad Omaid — Founder and Head of AI at Magnus Mage. A pale cement-grey banner with a slowly drifting colour wash behind it. The lead text: I build AI and Web3 systems an organisation can hand real work to — where the model proposes, deterministic code holds the authority, every decision leaves a receipt anyone can re-run, and a human stays in the loop. Below it a tag reads HACKATHONS — one win so far, more to come. On the right, an animated figure-eight delivery loop drawn as a solid raised track. Six coloured blocks stand on it in order — PLAN, CODE, BUILD, TEST, RELEASE and MONITOR — each casting a shadow, and at the crossing where both halves of the loop meet sits a cut gem labelled AI CORE. A pulse of light runs the whole circuit without stopping, passing through the core twice a lap, and each block lifts and lights up as the pulse reaches it. Along the bottom: Python, TypeScript, Solidity, PyTorch; on-premises and air-gapped, no data leaves the building; 8+ years; delivered in Pakistan, South Korea, Sweden and the UAE." />
 </p>
 
 <p align="center">
@@ -30,8 +30,6 @@ I take on a small number of engagements at a time, through Magnus Mage.
 | 🔒 **Private & on-prem AI** | Open-weight models on your own GPUs via Ollama/vLLM, privacy-aware routing, air-gapped deployment. Your data never leaves your network. |
 | 🎯 **Fine-tuning & LLMOps** | QLoRA/PEFT on Mistral, Qwen and DeepSeek bases, evaluation harnesses, GGUF export, serving, rollback and cost/latency trade-offs you can actually defend. |
 | 🛡️ **AI security** | Authorized penetration testing, evidence-gated vulnerability automation, OWASP / SOC 2 / ISO 27001 control mapping, and agent guardrail design. |
-
-📫 **[umaidfaisal@outlook.com](mailto:umaidfaisal@outlook.com)** · 💼 **[linkedin.com/in/momaid](https://www.linkedin.com/in/momaid)** · 📍 Lahore, Pakistan — remote worldwide, open to relocation
 
 ---
 
@@ -90,7 +88,7 @@ The same shape every time, because it is the shape that survives someone checkin
 | **Magnus Mage** | Founder · Head of AI | 2019 – present · Pakistan / UAE |
 | **CreataChain** | Principal Architect & Researcher → Advisor | 2021 – present · South Korea |
 | **Xyress** | Co-Founder & Principal Architect → Technical Advisor | 2024 – present · UAE |
-| **Haidrun** | Co-Owner & Technology Partner | 2021 – present · Sweden |
+| **Haidrun** | Co-Owner & Technology Partner | 2021 – 2026 · Sweden |
 | **Fincor** | Co-Head of Research · co-inventor, Proof of Unity | 2018 – 2022 |
 
 Selected systems: **Bugshot** — a self-hosted, confirmation-first vulnerability platform, 51.7K lines across 162 files, 71 scanners over 42 categories, mapped through a 192-CWE crosswalk. **AI Hacker Agent** — an on-device LLM security agent, 3,446-example training corpus, 86/87 API tests passing, human approval required before any state-changing action. **CreataChain KYT** — the AI monitoring layer for a live L1 running 65 nodes and 26.1M+ blocks.
@@ -113,11 +111,11 @@ take my word for it.
 
 | Credential | Issuer | Issued | Verify |
 | --- | --- | --- | --- |
-| **Fundamentals of AI Agents Using RAG and LangChain** | IBM · via Coursera | Aug 2026 | [`VCWW2CIT5D60`](https://coursera.org/verify/VCWW2CIT5D60) |
+| **Fundamentals of AI Agents Using RAG and LangChain** | IBM · Coursera | Aug 2026 | [`VCWW2CIT5D60`](https://coursera.org/verify/VCWW2CIT5D60) |
 | **API Development and Model Serving** | Coursera | Aug 2026 | [`5QVFYLF74K0V`](https://www.coursera.org/account/accomplishments/verify/5QVFYLF74K0V) |
 | **Jr Penetration Tester** — learning path | TryHackMe | Apr 2025 | [`THM-JXTIGANLDD`](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-JXTIGANLDD.pdf) |
-| **Generative AI for Executives and Business Leaders** | IBM · via Coursera | Jun 2024 | [`ZG8LAHYY4RZM`](https://www.coursera.org/account/accomplishments/records/ZG8LAHYY4RZM) |
-| **Agile Project Management Professional Certificate** | Atlassian · via LinkedIn Learning | Jun 2024 | [`80b7b7a0…22b62aa`](https://www.linkedin.com/learning/certificates/80b7b7a007e91b585238b3825912d4a3a3a2403c9be8995c600d4419122b62aa) |
+| **Generative AI for Executives and Business Leaders** | IBM · Coursera | Jun 2024 | [`ZG8LAHYY4RZM`](https://www.coursera.org/account/accomplishments/records/ZG8LAHYY4RZM) |
+| **Agile Project Management Professional Certificate** | Atlassian | Jun 2024 | [`80b7b7a0…22b62aa`](https://www.linkedin.com/learning/certificates/80b7b7a007e91b585238b3825912d4a3a3a2403c9be8995c600d4419122b62aa) |
 
 ---
 
