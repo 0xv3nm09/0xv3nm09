@@ -25,11 +25,13 @@ I take on a small number of engagements at a time, through Magnus Mage.
 
 | | |
 | --- | --- |
-| ⚡ **MVP, fast** | A working, demoable system — agent, RAG pipeline, or security automation — scoped and standing up in weeks, not quarters. Built to be extended, not thrown away. |
+| ⚡ **MVP, end to end** | A working product in weeks — **real API calls, real data, deployed behind CI**, with logs you can read and a demo you can run yourself. Web app, dashboard, API, an agent with real MCP tools, or a contract on testnet. Written to be extended, not rewritten. |
 | 🏗️ **Production systems** | Multi-tenant SaaS, row-level security, RBAC, per-tenant budgets, audit logs, CI/CD and the operational handover. A recent one went from scope to live in **seven months** with a small team. |
-| 🔒 **Private & on-prem AI** | Open-weight models on your own GPUs via Ollama/vLLM, privacy-aware routing, air-gapped deployment. Your data never leaves your network. |
-| 🎯 **Fine-tuning & LLMOps** | QLoRA/PEFT on Mistral, Qwen and DeepSeek bases, evaluation harnesses, GGUF export, serving, rollback and cost/latency trade-offs you can actually defend. |
-| 🛡️ **AI security** | Authorized penetration testing, evidence-gated vulnerability automation, OWASP / SOC 2 / ISO 27001 control mapping, and agent guardrail design. |
+| ⚙️ **DevOps, scaling & planning** | Docker, Kubernetes and CI/CD from first deploy through GPU inference under load — **capacity and cost ceilings worked out before they bite**, plus the architecture and review guidelines a team keeps following after the engagement ends. |
+| ⛓️ **On-chain & verifiable** | Solidity on EVM L2s, with the rule published so **anyone can recompute a decision for free** and custody made impossible by construction rather than by policy. Every number re-derivable from committed bytes. |
+| 🔒 **Private & on-prem AI** | Open-weight models on your own GPUs — vLLM or Ollama, quantized to fit the cards you have, privacy-aware routing, air-gapped if needed. **Your prompts and your logs stay on your network.** |
+| 🎯 **Fine-tuning & LLMOps** | QLoRA/PEFT on Llama, Qwen, Mistral and DeepSeek bases, **eval harnesses you can read**, GGUF export, serving, versioning and rollback — with cost and latency numbers you can defend in a review. |
+| 🛡️ **AI security** | Authorized penetration testing, evidence-gated vulnerability automation, and agent guardrails that hold: approval before privileged actions, least-privilege tool scopes, **a receipt for every decision**. OWASP / SOC 2 / ISO 27001 mapping. |
 
 ---
 
